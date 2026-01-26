@@ -12,7 +12,7 @@ app.use(cors({
 
 app.use(express.json({limit:"16kb"})) // limit laga  dete hain kaafi baar 
 
-app.use(express.urlencoded({extended: true, limit:"16kb"})) // url mein kaafi baar % ata hai kaafi baar + ata hai 
+app.use(express.urlencoded({extended: true, limit:"16kb"})) //  to correctly parse data from URLs, including special characters 
 
 app.use(express.static("public")) // kuch asetests ko public mein rakh dete hain 
 
