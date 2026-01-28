@@ -1,5 +1,8 @@
 
 //require('dotenv').config({path: './env'})
+import express from "express"; // express app bana padhenga 
+const app = express();
+
 
 import dotenv from "dotenv"
 import connectDB from "./db/index.js";

@@ -1,8 +1,9 @@
 const asyncHandler=(requestHandler)=>{
-   (req,res,next)=>{
+   return (req,res,next)=>{ // return karna jaroori hai yahan 
     Promise.resolve(requestHandler(req,res,next)).
     catch ((err)=> next(err))
    }
+
 }
 
 
